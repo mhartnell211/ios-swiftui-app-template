@@ -9,6 +9,7 @@ targets:
     platform: iOS
     sources: 
       - path: Sources
+      - path: Sources/Info.plist
     info:
       path: Sources/Info.plist
       properties:
